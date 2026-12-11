@@ -170,7 +170,7 @@
                     <img
                       style="width:50%; display: block; margin: 0 auto; padding: 1%;"
                       alt="profile photo"
-                      src="images/photo/my_photo.jpg"
+                      src="images/photo/my_photo.png"
                       class="hoverZoomLink"
                     />
                     <!--a href="https://visitorbadge.io/status?path=https%3A%2F%2Fzhoues.github.io">
@@ -193,22 +193,15 @@
   </table>
 
   <!-- News -->
-  <table style="width:90%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tbody>
-
-      <!-- <br> -->
-      <heading>News</heading>
-      <br>
-      <!-- <td style="padding:0px;width:100%;vertical-align:middle"> -->
-        <p>
-          <li>
-            [2026/02]🎉 <a href="https://coolmakersss.github.io/GraspLDP.github.io/" target="_blank">GraspLDP</a> gets accepted to <a href="https://cvpr.thecvf.com/Conferences/2026" target="_blank">CVPR  2026</a>!
-          </li>
-        </p>
-      <!-- </td> -->
-      </tr>
-    </tbody>
-  </table>
+  <heading>News</heading>
+  <ul style="padding-left:0;list-style-position:inside;">
+    <li>
+      [2026/06]🎉 <a href="https://ieeexplore.ieee.org/abstract/document/11776796/" target="_blank">Escaping the Greedy Trap</a> was accepted to <a href="https://2026.ieee-iros.org/" target="_blank">IROS 2026</a>!
+    </li>
+    <li>
+      [2026/02]🎉 <a href="https://coolmakersss.github.io/GraspLDP.github.io/" target="_blank">GraspLDP</a> gets accepted to <a href="https://cvpr.thecvf.com/Conferences/2026" target="_blank">CVPR  2026</a>!
+    </li>
+  </ul>
 
   <!-- Selected Research -->
   <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
@@ -218,6 +211,45 @@
       <br>
 
       <spacer></spacer>
+      <!-- Escaping the Greedy Trap -->
+      <tr bgcolor="#fffff0">
+        <td style="padding:20px;width:40%;vertical-align:middle">
+          <img src="images/publication_preview/iros26_greedy_trap.png" width="320" style="max-width:100%;height:auto"
+            alt="BiSC-CQN overview showing coarse-to-fine action selection and the critic architecture">
+        </td>
+
+        <td style="padding:20px;width:65%;vertical-align:middle">
+          <a href="https://ieeexplore.ieee.org/abstract/document/11776796/" target="_blank">
+            <papertitle>Escaping the Greedy Trap: Robust Manipulation via Spatial Beam Search in Coarse-to-fine Reinforcement Learning</papertitle>
+          </a>
+          <br>
+          <spacer></spacer>
+          <a class="a2" href="https://ieeexplore.ieee.org/author/382784433994949">Yuanhao Xiang</a>,
+          <a class="a2" href="https://ieeexplore.ieee.org/author/37086801640">Jianwei Niu</a>,
+          <a class="a2" href="https://ieeexplore.ieee.org/author/37086841710">Ningbo Gu</a>,
+          <b>Enda Xiang</b>,
+          <a class="a2" href="https://ieeexplore.ieee.org/author/37089928230">Jingzhi Cui</a>,
+          <a class="a2" href="https://ieeexplore.ieee.org/author/37090064694">Xinli Zhong</a>,
+          <a class="a2" href="https://ieeexplore.ieee.org/author/37090027681">Mu Li<sup>†</sup></a>
+          <br>
+          <spacer></spacer>
+          <a class="a1" href="https://ieeexplore.ieee.org/abstract/document/11776796/">[Paper]</a> /
+          <button type="button" class="copy-text" style="padding:0;border:0;background:none;font:inherit"
+            data-bibtex="@inproceedings{xiang2026escaping,
+  title={Escaping the Greedy Trap: Robust Manipulation via Spatial Beam Search in Coarse-to-fine Reinforcement Learning},
+  author={Xiang, Yuanhao and Niu, Jianwei and Gu, Ningbo and Xiang, Enda and Cui, Jingzhi and Zhong, Xinli and Li, Mu},
+  booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year={2026},
+  pages={6941--6948},
+  doi={10.1109/IROS61738.2026.11776796}
+}" onclick="copyBibTeX(this)">[BibTeX]</button>
+          <span class="copy-success" role="status">Copy Success!</span>
+          <br>
+          <spacer></spacer>
+          <em><b>IROS 2026</b></em>
+        </td>
+      </tr>
+
       <!-- GraspLDP -->
       <tr onmouseout="malle_stop()" onmouseover="malle_start()" bgcolor="#ffffdc">
         <td style="padding:20px;width:40%;vertical-align:middle">
@@ -319,7 +351,7 @@
             <br>
             <td style="padding:0px;width:100%;vertical-align:middle">
               <p>
-                <li>Conference Reviewer: CVPR, NIPS, ICLR, IJCAI...</li>
+                <li>Conference Reviewer: CVPR, ICLR, NIPS, ICRA, CoRL, IJCAI...</li>
               </p>
               <p>
                 <li>Journal Reviewer: T-Mech, TASE...</li>
